@@ -1124,3 +1124,112 @@
   to = "/peregrinaciones-2027/medjugorje-dubrovnik-split-2027.html"
   status = 200
   force = true
+
+# Group service pages: bilingual clean URLs backed by blog files.
+[[redirects]]
+  from = "/blog/peregrinaciones-para-parroquias-es.html"
+  to = "/peregrinaciones-para-parroquias-es"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/peregrinaciones-para-parroquias-es"
+  to = "/peregrinaciones-para-parroquias-es"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/peregrinaciones-para-parroquias-es.html"
+  to = "/peregrinaciones-para-parroquias-es"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/peregrinaciones-para-parroquias-es"
+  to = "/blog/peregrinaciones-para-parroquias-es.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/blog/viajes-en-grupo-a-medida-es.html"
+  to = "/viajes-en-grupo-a-medida-es"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/viajes-en-grupo-a-medida-es"
+  to = "/viajes-en-grupo-a-medida-es"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/viajes-en-grupo-a-medida-es.html"
+  to = "/viajes-en-grupo-a-medida-es"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/viajes-en-grupo-a-medida-es"
+  to = "/blog/viajes-en-grupo-a-medida-es.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/blog/pilgrimages-for-parishes.html"
+  to = "/pilgrimages-for-parishes"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/pilgrimages-for-parishes"
+  to = "/pilgrimages-for-parishes"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pilgrimages-for-parishes.html"
+  to = "/pilgrimages-for-parishes"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pilgrimages-for-parishes"
+  to = "/blog/pilgrimages-for-parishes.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/blog/tailor-made-group-travel.html"
+  to = "/tailor-made-group-travel"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/tailor-made-group-travel"
+  to = "/tailor-made-group-travel"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/tailor-made-group-travel.html"
+  to = "/tailor-made-group-travel"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/tailor-made-group-travel"
+  to = "/blog/tailor-made-group-travel.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/peregrinaciones-para-parroquias"
+  to = "/peregrinaciones-para-parroquias-es"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/viajes-en-grupo-a-medida"
+  to = "/viajes-en-grupo-a-medida-es"
+  status = 301
+  force = true

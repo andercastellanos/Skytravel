@@ -194,8 +194,13 @@
         /^\/13056452625\/?$/.test(url.pathname)) {
       var page = pageDetails();
       var reference = newLeadReference();
-      // Rewrite synchronously; normal, keyboard, Ctrl/Cmd and middle clicks all use this href.
-      link.href = 'https://wa.me/13056452625?text=' + encodeURIComponent(buildMessage(page));
+      // Proposal buttons already contain the fields needed to request a quote.
+      var preserveProposal = link.dataset.section === 'group-proposal' &&
+        (url.searchParams.get('text') || '').trim();
+      // Rewrite general links synchronously for all supported activation methods.
+      if (!preserveProposal) {
+        link.href = 'https://wa.me/13056452625?text=' + encodeURIComponent(buildMessage(page));
+      }
       fireGtagEvent('whatsapp_click', {
         section: link.dataset.section || (link.classList.contains('stjm-wa-float') ? 'floating_button' : 'unknown'),
         page_label: clipText(page.label, 100),

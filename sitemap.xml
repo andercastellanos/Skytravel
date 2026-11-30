@@ -819,4 +819,32 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.skytraveljm.com/peregrinaciones-2027/medjugorje-dubrovnik-split-2027"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.skytraveljm.com/peregrinaciones-2027/medjugorje-dubrovnik-split-2027-es"/>
   </url>
+  <url>
+    <loc>https://www.skytraveljm.com/peregrinaciones-para-parroquias-es</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.skytraveljm.com/peregrinaciones-para-parroquias-es"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.skytraveljm.com/pilgrimages-for-parishes"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.skytraveljm.com/peregrinaciones-para-parroquias-es"/>
+  </url>
+  <url>
+    <loc>https://www.skytraveljm.com/viajes-en-grupo-a-medida-es</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.skytraveljm.com/viajes-en-grupo-a-medida-es"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.skytraveljm.com/tailor-made-group-travel"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.skytraveljm.com/viajes-en-grupo-a-medida-es"/>
+  </url>
+  <url>
+    <loc>https://www.skytraveljm.com/pilgrimages-for-parishes</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.skytraveljm.com/peregrinaciones-para-parroquias-es"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.skytraveljm.com/pilgrimages-for-parishes"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.skytraveljm.com/peregrinaciones-para-parroquias-es"/>
+  </url>
+  <url>
+    <loc>https://www.skytraveljm.com/tailor-made-group-travel</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.skytraveljm.com/viajes-en-grupo-a-medida-es"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.skytraveljm.com/tailor-made-group-travel"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.skytraveljm.com/viajes-en-grupo-a-medida-es"/>
+  </url>
 </urlset>
