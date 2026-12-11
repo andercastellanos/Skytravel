@@ -13,6 +13,13 @@
     (function () { try { var m = /[?&]internal=([01])(?:&|$)/.exec(location.search); if (m) localStorage.setItem('stjm_internal', m[1]); if (localStorage.getItem('stjm_internal') === '1') gtag('set', { traffic_type: 'internal' }); } catch (e) {} })();
     gtag('config', 'G-6FM6Y5W6ZM');
   </script>
+  <!-- Microsoft Clarity: heatmaps and session recordings (project zrixkblvu2). Team browsers marked with ?internal=1 are tagged internal=true. -->
+  <script>
+    (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", "zrixkblvu2");
+    try { if (localStorage.getItem('stjm_internal') === '1') window.clarity('set', 'internal', 'true'); } catch (e) {}
+    // Copy GA4 lead events into Clarity so recordings can be filtered by them.
+    (function () { var g = window.gtag; if (typeof g !== 'function') return; var lead = { whatsapp_click: 1, contact_form_success: 1, contact_click: 1 }; window.gtag = function (cmd, name) { try { if (cmd === 'event' && lead[name]) window.clarity('event', name); } catch (e) {} return g.apply(this, arguments); }; })();
+  </script>
   <title>Holy Land Pilgrimage 2021 Photo Gallery | Sky Travel J&amp;M Catholic Spiritual Journeys</title>
   <link rel="canonical" href="https://www.skytraveljm.com/experiences/tierrasanta2021">
   <meta name="description" content="Discover our 2021 Holy Land pilgrimage through photos of Jerusalem, Bethlehem, Galilee and Nazareth, following the biblical paths where Jesus lived.">
