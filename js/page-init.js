@@ -219,7 +219,7 @@
 
     function ensureSiteTracking() {
         if (window.SkyTravelTracking) return Promise.resolve();
-        return loadScript(basePath + 'js/site-tracking.js?v=20261130');
+        return loadScript(basePath + 'js/site-tracking.js?v=20261215');
     }
 
     function initFloatingWhatsApp() {

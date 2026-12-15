@@ -34,6 +34,17 @@
   [headers.values]
     Cache-Control = "public, max-age=15552000"
 
+# PDF itineraries: point Google at the HTML trip page that now carries the same itinerary
+[[headers]]
+  for = "/pdf/es/Camino_de_Santiago_Avila_2027.pdf"
+  [headers.values]
+    Link = "<https://www.skytraveljm.com/camino-de-santiago-es>; rel=\"canonical\""
+
+[[headers]]
+  for = "/pdf/es/Peregrinacion_bajo_el_manto_de_Maria_2027.pdf"
+  [headers.values]
+    Link = "<https://www.skytraveljm.com/peregrinacion-fatima-lourdes-garabandal-es>; rel=\"canonical\""
+
 [[headers]]
   for = "/images/favicon/*"
   [headers.values]
