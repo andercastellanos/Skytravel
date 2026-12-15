@@ -118,7 +118,11 @@ const server=http.createServer((req,res)=>{
   '/fatima-lourdes-garabandal-pilgrimage':{es:'Peregrinación Bajo el Manto de María 2027',en:'Under Mary’s Mantle 2027 pilgrimage'},
   '/peregrinacion_mexico_cancun_2027':{es:'Peregrinación a Guadalupe, México y Cancún 2027',en:'Guadalupe, Mexico & Cancún 2027 pilgrimage'},
   '/peregrinacion-guadalupe-mexico-cancun':{es:'Peregrinación a Guadalupe, México y Cancún 2027',en:'Guadalupe, Mexico & Cancún 2027 pilgrimage'},
-  '/guadalupe-mexico-cancun-pilgrimage':{es:'Peregrinación a Guadalupe, México y Cancún 2027',en:'Guadalupe, Mexico & Cancún 2027 pilgrimage'}
+  '/guadalupe-mexico-cancun-pilgrimage':{es:'Peregrinación a Guadalupe, México y Cancún 2027',en:'Guadalupe, Mexico & Cancún 2027 pilgrimage'},
+  '/camino-de-santiago':{es:'Peregrinación al Camino de Santiago y Ávila 2027',en:'Camino de Santiago & Ávila 2027 pilgrimage'},
+  '/medjugorje-dubrovnik-split-2027':{es:'Peregrinación a Medjugorje y Croacia 2027',en:'Medjugorje and Croatia 2027 pilgrimage'},
+  '/italia-roma-cinque-terre-costa-amalfitana':{es:'Viaje a Italia en grupo 2027',en:'Italy Group Tour 2027'},
+  '/italy-rome-cinque-terre-amalfi-coast':{es:'Viaje a Italia en grupo 2027',en:'Italy Group Tour 2027'}
  };
 // An independent expectation based on complete word end positions in document.title.
 function expectedTitleLabel(title){
@@ -164,16 +168,24 @@ function assertWholeTitleLabel(label,title){
   const event=actual[0],code=event.params.lead_ref;
   assert.ok(event.params.page_label.length<100,'GA4 page_label stays below 100 characters');
   if(!trip)assertWholeTitleLabel(event.params.page_label,meta.title);
-  assert.match(code,/^[23456789ABCDEFGHJKLMNPQRSTUVWXYZ]{5}$/);
+  assert.match(code,/^[23456789ABCDEFGHJKLMNPQRSTUVWXYZ]{4}$/);
   assert.deepEqual(event,{name:'whatsapp_click',params:{page_path:meta.path,page_language:meta.lang,section,page_label:label,lead_ref:code,source_label:source,landing_path:options.landing||meta.path}});
   const href=await page.locator(selector).nth(index).getAttribute('href');
   const message=new URL(href).searchParams.get('text');
   assertNoAstral(message);
   assert.ok(message.length<500,'message below 500 characters');
-  const shown=/[.!?…]$/.test(label)?label:label+'.';
-  const expected=es?`Hola, vengo de la página web de Sky Travel J&M. Página: ${shown} Quiero saber más información.`:`Hello, I'm coming from the Sky Travel J&M website. Page: ${shown} I'd like more information.`;
-  assert.equal(message,expected,'short greeting: from the website plus the page');
-  assert.ok(!message.includes(code)&&!message.includes('\n'),'no ref code or extra lines in the message');
+  // Short greeting: the trip (or page) and the 4-character code in brackets, nothing else.
+  const tag=` (${code})`;
+  let expected;
+  if(trip){
+   const lower=trip.charAt(0).toLowerCase()+trip.slice(1);
+   expected=es?`Hola, me interesa ${/^viaje/.test(lower)?'el':'la'} ${lower}.${tag}`:`Hi, I'm interested in the ${trip}.${tag}`;
+  }else{
+   const shown=label.replace(/[.!?…]+$/,'');
+   expected=es?`Hola, quisiera información. Página: ${shown}${tag}`:`Hi, I'd like more information. Page: ${shown}${tag}`;
+  }
+  assert.equal(message,expected,'short greeting: trip or page plus the short code');
+  assert.ok(message.endsWith(tag)&&message.split(code).length===2&&!message.includes('\n'),'code appears once, at the end, no extra lines');
   assert.ok(!message.includes('utm_source=')&&!message.includes('private-search-query'),'no query strings/referrer paths in the message');
   return {page:meta.path,language:meta.lang,section,activation:options.type||'click',message,length:message.length,event};
  }
@@ -268,7 +280,7 @@ function assertWholeTitleLabel(label,title){
   assert.ok(await page.locator('.stjm-wa-float').evaluate(e=>parseFloat(getComputedStyle(e).transitionDuration)<=0.00001));
   await page.emulateMedia({reducedMotion:'no-preference'});
   // Reload both owners twice; dynamic/footer links must still generate one event.
-  await page.addScriptTag({url:origin+'/js/site-tracking.js?v=20261110b'});
+  await page.addScriptTag({url:origin+'/js/site-tracking.js?v=20261215'});
   await page.addScriptTag({url:origin+'/js/contact-tracking.min.js?v=20261031'});
   const one=await tap(page,'.stjm-wa-float');assert.equal(one.length,1);
   await recorder(page);await page.locator('.stjm-wa-float').evaluate(e=>{e.click();e.click();});
