@@ -563,6 +563,18 @@
   force = true
 
 [[redirects]]
+  from = "/privacy-policy.html"
+  to = "/privacy-policy"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/politica-de-privacidad-es.html"
+  to = "/politica-de-privacidad-es"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/contact.html"
   to = "/contact"
   status = 301
