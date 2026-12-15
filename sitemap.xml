@@ -22,6 +22,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.skytraveljm.com/about-es"/>
   </url>
   <url>
+    <loc>https://www.skytraveljm.com/politica-de-privacidad-es</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.skytraveljm.com/politica-de-privacidad-es"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.skytraveljm.com/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.skytraveljm.com/politica-de-privacidad-es"/>
+  </url>
+  <url>
+    <loc>https://www.skytraveljm.com/privacy-policy</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.skytraveljm.com/politica-de-privacidad-es"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.skytraveljm.com/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.skytraveljm.com/politica-de-privacidad-es"/>
+  </url>
+  <url>
     <loc>https://www.skytraveljm.com/blog</loc>
     <lastmod>2026-10-06</lastmod>
   </url>
