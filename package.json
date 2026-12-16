@@ -5,7 +5,8 @@
     "dev": "netlify dev",
     "check:links": "node scripts/check-internal-links.js",
     "check:urls": "node scripts/check-clean-urls.js",
-    "optimize-images": "node scripts/optimize-images.js"
+    "optimize-images": "node scripts/optimize-images.js",
+    "clarity:export": "node scripts/clarity-export.mjs"
   },
   "devDependencies": {
     "netlify-cli": "^23.7.3",
@@ -13,6 +14,7 @@
     "sharp": "^0.33.5"
   },
   "dependencies": {
+    "@netlify/blobs": "^10.7.13",
     "@notionhq/client": "^2.3.0",
     "jspdf": "^4.2.0",
     "resend": "^6.12.4"
