@@ -14,3 +14,6 @@ Thumbs.db
 # IDE files
 .vscode/
 .idea/deno.lock
+
+# Clarity spreadsheet export (the site publishes everything in the repo)
+clarity-export.csv
